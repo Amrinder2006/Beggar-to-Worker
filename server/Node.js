@@ -20,7 +20,7 @@ app.use(express.urlencoded({ extended: true }));
 app.use(fileuploader());
 
 const MYSQ = sql.createConnection({
-  host: "mysql-e263de3-nitj-c81f.e.aivencloud.com",
+  host: "mysql-dec4c31-nitj-c81f.f.aivencloud.com",
   port: 16666,
   user: "avnadmin",
   password: process.env.DB_PASSWORD,
